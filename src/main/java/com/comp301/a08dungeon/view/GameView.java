@@ -75,7 +75,7 @@ public class GameView implements FXComponent {
                 cell.getChildren().add(image);
             } catch (Exception e) {
                 Label fallback = new Label(piece.getName().substring(0, 1));
-                fallback.setStyle("-fx-font-size: 20px; -fx-text-fill: white;");
+                fallback.setStyle("-fx-font-size: 20px; -fx-text-fill: #ffffff;");
                 cell.getChildren().add(fallback);
             }
         }

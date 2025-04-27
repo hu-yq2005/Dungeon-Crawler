@@ -33,10 +33,10 @@ public class TitleScreenView implements FXComponent {
         title.setStyle("-fx-font-size: 40px; -fx-font-weight: bold; -fx-text-fill: #9bccd4;");
 
         Label highScore = new Label("High Score: " + model.getHighScore());
-        highScore.setStyle("-fx-font-size: 24px; -fx-text-fill: white;");
+        highScore.setStyle("-fx-font-size: 24px; -fx-text-fill: #ffffff;");
 
         Label lastScore = new Label("Last Score: " + model.getCurScore());
-        lastScore.setStyle("-fx-font-size: 24px; -fx-text-fill: white;");
+        lastScore.setStyle("-fx-font-size: 24px; -fx-text-fill: #ffffff;");
 
         Button start = new Button("Start Game");
         start.getStyleClass().add("title-button");
