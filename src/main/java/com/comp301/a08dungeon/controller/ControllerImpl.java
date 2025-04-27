@@ -11,26 +11,35 @@ public class ControllerImpl implements Controller {
 
     @Override
     public void moveUp() {
-        model.moveUp();
+    if (model.getStatus() == Model.STATUS.IN_PROGRESS) {
+      model.moveUp();
+        }
     }
 
     @Override
     public void moveDown() {
-        model.moveDown();
+    if (model.getStatus() == Model.STATUS.IN_PROGRESS) {
+      model.moveDown();
+        }
     }
 
     @Override
     public void moveLeft() {
-        model.moveLeft();
+    if (model.getStatus() == Model.STATUS.IN_PROGRESS) {
+      model.moveLeft();
+        }
     }
 
     @Override
     public void moveRight() {
-        model.moveRight();
+    if (model.getStatus() == Model.STATUS.IN_PROGRESS) {
+      model.moveRight();
+        }
     }
 
     @Override
     public void startGame() {
+        if (model.getStatus() == Model.STATUS.END_GAME) {}
         model.startGame();
     }
 }

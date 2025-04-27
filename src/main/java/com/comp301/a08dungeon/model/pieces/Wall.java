@@ -3,6 +3,6 @@ package com.comp301.a08dungeon.model.pieces;
 public class Wall extends APiece {
 
   public Wall() {
-    super("Wall", "src/main/java/com/comp301/a08dungeon/model/resources/wall.png");
+    super("Wall", "images/wall.png");
   }
 }

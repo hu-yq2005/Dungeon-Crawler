@@ -1,0 +1,19 @@
+
+.control-button {
+    -fx-font-size: 24px;
+    -fx-background-color: #9bccd4;
+    -fx-text-fill: white;
+    -fx-background-radius: 30px;
+    -fx-border-radius: 30px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 1);
+}
+
+.control-button:hover {
+    -fx-background-color: #9bccd4;
+    -fx-cursor: hand;
+}
+
+.control-button:pressed {
+    -fx-background-color: #9bccd4;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 3, 0, 0, 1);
+}

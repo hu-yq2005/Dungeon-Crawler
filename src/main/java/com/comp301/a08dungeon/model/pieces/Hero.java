@@ -2,7 +2,7 @@ package com.comp301.a08dungeon.model.pieces;
 
 public class Hero extends APiece implements MovablePiece {
   public Hero() {
-    super("Hero", "src/main/java/com/comp301/a08dungeon/model/resources/hero.png");
+    super("Hero", "images/hero.png");
   }
 
   public CollisionResult collide(Piece other) {
