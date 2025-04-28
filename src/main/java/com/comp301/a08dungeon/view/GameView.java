@@ -26,22 +26,22 @@ public class GameView implements FXComponent {
 
     @Override
     public Parent render() {
-        // 主容器
+
         VBox root = new VBox(20);
         root.setAlignment(Pos.CENTER);
         root.setStyle("-fx-background-color: #7a667b;");
 
-        // 分数标签
+
         Label scoreLabel = new Label("Score: " + model.getCurScore());
         scoreLabel.setStyle("-fx-font-size: 24px; -fx-text-fill: white;");
 
-        // 游戏棋盘
+
         GridPane grid = createGameGrid();
 
-        // 控制按钮
+
         HBox controls = createControlButtons();
 
-        // 组合组件
+
         root.getChildren().addAll(scoreLabel, grid, controls);
         return root;
     }
@@ -83,27 +83,24 @@ public class GameView implements FXComponent {
     }
 
     private HBox createControlButtons() {
-        // 创建方向按钮
+
         Button up = createButton("↑", controller::moveUp);
         Button down = createButton("↓", controller::moveDown);
         Button left = createButton("←", controller::moveLeft);
         Button right = createButton("→", controller::moveRight);
 
-        // 使用网格布局更精确控制位置
         GridPane grid = new GridPane();
         grid.setAlignment(Pos.CENTER);
         grid.setHgap(10);
         grid.setVgap(10);
 
-        // 第一行：上按钮
-        grid.add(up, 1, 0);    // Column 1, Row 0
 
-        // 第二行：左 + 下 + 右
-        grid.add(left, 0, 1);  // Column 0, Row 1
-        grid.add(down, 1, 1);  // Column 1, Row 1
-        grid.add(right, 2, 1); // Column 2, Row 1
+        grid.add(up, 30, 0);    // Column 30, Row 0
+        grid.add(left, 29, 1);  // Column 29, Row 1
+        grid.add(down, 30, 1);  // Column 30, Row 1
+        grid.add(right, 31, 1); // Column 31, Row 1
 
-        return new HBox(grid); // 将网格布局包装在HBox中保持居中
+        return new HBox(grid);
     }
 
     private Button createButton(String text, Runnable action) {

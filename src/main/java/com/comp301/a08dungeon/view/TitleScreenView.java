@@ -25,7 +25,7 @@ public class TitleScreenView implements FXComponent {
         BorderPane root = new BorderPane();
         root.setStyle("-fx-background-color: #e08583;");
 
-        // 中央内容
+
         VBox center = new VBox(20);
         center.setAlignment(Pos.CENTER);
 
@@ -40,13 +40,13 @@ public class TitleScreenView implements FXComponent {
 
         Button start = new Button("Start Game");
         start.getStyleClass().add("title-button");
-        start.setFocusTraversable(false); // 禁用按钮焦点
+        start.setFocusTraversable(false);
         start.setOnAction(e -> controller.startGame());
 
         center.getChildren().addAll(title, highScore, lastScore, start);
         root.setCenter(center);
 
-        // 底部署名
+
         Label signature = new Label("By Yanqiu Hu");
         signature.setStyle("-fx-font-size: 18px; -fx-text-fill: #040303;");
         BorderPane.setMargin(signature, new Insets(10));

@@ -6,9 +6,6 @@ import com.comp301.a08dungeon.model.Observer;
 import javafx.application.Platform;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
-import javafx.scene.control.Label;
-import javafx.scene.layout.Pane;
-import javafx.scene.layout.StackPane;
 import javafx.scene.layout.VBox;
 import javafx.stage.Stage;
 
@@ -27,8 +24,8 @@ public class View implements FXComponent, Observer {
   @Override
   public Parent render() {
     VBox root = new VBox();
-    root.setFocusTraversable(true);  // 允许根节点接收焦点
-    root.requestFocus();             // 主动请求焦点
+    root.setFocusTraversable(true);
+    root.requestFocus();
 
     if (model.getStatus() == Model.STATUS.END_GAME) {
       root.getChildren().add(new TitleScreenView(controller, model).render());
@@ -41,7 +38,6 @@ public class View implements FXComponent, Observer {
   @Override
   public void update() {
     Platform.runLater(() -> {
-      // 使用 stage 更新场景
       Scene scene = new Scene(render(), stage.getScene().getWidth(), stage.getScene().getHeight());
       scene.getStylesheets().add("dungeon.css");
       stage.setScene(scene);
